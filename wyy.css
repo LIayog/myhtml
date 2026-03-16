@@ -1,0 +1,483 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+a {
+	text-decoration: none;
+}
+
+li {
+	list-style: none;
+}
+.dh{
+	width: 1090px;
+	height: 78px;
+	background-color:black;
+	margin: auto;
+	margin-bottom: 1px;
+}
+.dh .zh1_one{
+	float: left;
+	height: 78px;
+	width: 195px;
+	background-color: black;
+	
+}
+.dh .zh1_one img{
+	float: left;
+	width: 50px;
+	height: 50px;
+	border-radius: 25px;
+	background-size: 50%;
+	margin-top: 13px;
+}
+.dh .zh1_one a{
+	float: right;
+	color: azure;
+	font-size: 27px;
+	margin-top: 20px;
+	margin-bottom: 10px;
+}
+.dh .zh1_two{
+	float: left;
+	width:715px;
+	height: 78px;
+	background-color: black;
+}
+.dh .zh1_two ul{
+	margin-top: 8px;
+}
+.dh .zh1_two ul li {
+	display: inline-block;
+	padding-top: 10px;
+}
+.dh .zh1_two ul li a{
+	color:gray;
+	font-size: 17px;
+
+}
+.zh1_two ul li a:hover{
+	color: aliceblue;
+}
+.dh .zh1_two ul li {
+	height: 42px;
+	line-height: 42px;
+	margin: 0 20px;
+}
+.dh .zh1_therr{
+	float: left;
+	width: 180px;
+	height: 78px;
+	background-color: black;
+}
+.dh .ssl{
+	float: left;
+	width: 150px;
+	height: 30px;
+	background-color: azure;
+	margin-top: 20px;
+	border-radius: 20px;
+}
+.dh .ssl img{
+	width: 10px;
+	height: 10px;
+	padding: 10px 10px;
+}
+.dh .dl ul li a{
+	float: right;
+	font-size: 11px;
+	margin-top: 25px;
+	color: aliceblue;
+}
+.dh .dl ul li a:hover{
+	 color: aliceblue;
+}
+ .zh1_four{
+	width: 1090px;
+	height: 36px;
+	background-color:red;
+	margin:1px auto ;
+}
+.zh1_four ul li{
+	display: inline-block;
+	margin: 10px ;
+	margin-left: 100px;
+}
+.zh1_four ul li a{
+	color: aliceblue;
+}
+
+/* 			`				地二盒子									 */
+.hz2{
+	width: 1090px;
+	height: 320px;
+	background-color: azure;
+	margin: 2px auto;
+}
+#screen{
+	width: 9900px;
+	height: 320px;
+	animation: 8s AAA infinite;
+}
+#screen img{
+	float: left;
+	width: 810px;
+	height: 320px;
+}
+#tv{
+	width: 810px;
+	height: 320px;
+	/* 只有一张图片 */
+	overflow: hidden;
+}
+@keyframes AAA{
+	0%{}
+	/* 在x轴移动 */
+	25%{transform: translateX(0px)}
+	30%{transform: translateX(-810px)}
+	50%{transform: translateX(-810px)}
+	60%{transform: translateX(-1620px)}
+	75%{transform: translateX(-1620px)}
+	80%{transform: translateX(-2430px)}
+	100%{transform: translateX(-2430px)}
+}
+.zd{
+	float: right;
+	width: 280px;
+	height: 320px;
+	background-color: aqua;
+}
+.zd img{
+	width: 280px;
+	height: 320px;
+}
+/* 						第3333333333333333333333																		 */
+
+.hz3{
+	width: 1090px;
+	height: 800px;
+	background-color: aliceblue;
+	margin: 1px auto;
+}
+.hz3_1{
+	float: left;
+	width: 810px;
+	height: 62px;
+	background-color: aliceblue;
+	border-bottom: 2px solid red;
+	margin-bottom: 8px;
+}
+ .hz3_1 h1{
+ float: left;
+ margin: 10px 20px;
+}
+.hz3_1 ul li{
+ float: left;
+  margin-top: 8px;
+display: inline-block;
+ margin: 20px 0px;
+}
+.hz3_1 ul li a{
+ padding: 0 20px;
+ border-left: 1px solid #ccc;
+ font-size: 14px;
+ color: #000;
+
+}
+.hz3_1 ul li a:hover{
+ color: #00hz3;
+ text-decoration:underline;
+ }
+ .gd{
+	 float: right;
+	 margin-top: 20px;
+	 margin-right: 5px;
+ }
+ .hz3_1 .xiu:hover{
+  font-size: 14px;
+  color:darkgrey;_1
+  } 
+  /* 222222222222222222222222222222222222222222222222222222222222222222 */
+.hz3_2{
+	float: right;
+	width: 280px;
+	height: 860px;
+	background-color:aliceblue;
+}
+.hz3_r1{
+	float: right;
+	width: 280px;
+	height: 180px;
+	background-color: darkgray;
+}
+.hz3_r1 p{
+	margin: 20px 10px;
+	font-size: 14px;
+	letter-spacing: 2px;
+}
+.hz3_r1 a{
+	display: block;
+	background-color: red;
+	margin: 20px auto;
+	width: 80px;
+	height: 30px;
+	border-radius: 5px;
+	color: aliceblue;
+	font-size: 18px;
+}
+.hz3_r2{
+	width: 280px;
+	height: 500px;
+	background-color: aliceblue;
+}
+.hz3_r2 h3{
+	float: left;
+	margin: 5px 5px;
+}
+.hz3_r2 a{
+	float: right;
+	margin-top: 5px;
+	margin-right: 7px;
+}
+.gs{
+	float: left;
+	width: 280px;
+	height: 430px;
+	background-color: aliceblue;
+}
+.gs ul li {
+	float: left;
+	background-color: darkgray;
+	position: relative;
+	margin-top:17px;
+	margin-left: 24px;
+	width: 232px;
+	height: 65px;
+	border: 1px solid  black;
+	border-radius: 2px;
+}
+.gs img{
+	float: left;
+	width: 65px;
+	height: 65px;
+}
+.gs ul li p{
+	float: left;
+	margin-top: 35px;
+	margin-left: 8px;
+}
+.gs ul li a{
+	float: left;
+	margin-left: 10px;
+	color: black;
+}
+.gsa {
+	float: left;
+	height: 34px;
+	width: 182px;
+	background-color: darkgrey;
+	border-radius: 2px;
+	margin-top: 3px ;
+	margin-left: 49px;
+}
+.gsa a{
+	color: black;
+}
+.hz3_r3{
+	float: left;
+	width: 280px;
+	height: 190px;
+	background-color: aliceblue;
+}
+.hz3_r3_a{
+	width: 280px;
+	height: 40px;
+	background-color: aliceblue;
+}
+.hz3_r3_a h3{
+	float: left;
+	margin: 10px 10px;
+}
+.hz3_r3_b{
+	float: left;
+	width: 232px;
+	height: 120px;
+	background-color: aliceblue;
+	margin-left: 23px;
+}
+.hz3_r3_b ul li{
+	width: 232px;
+	height: 44px;
+	margin-top: 5px;
+	background-color: aliceblue;
+}
+.hz3_r3_b img{
+	width: 44px;
+	height: 44px;
+	float: left;
+}
+.hz3_r3_b ul li a{
+	float: left;
+}
+/* 33333333333333333333333333333333333333333333333333333333333333 */
+.hz3_3 ul li p{
+	margin-top: 10px;
+}
+.hz3_3{
+	height: 560px;
+	width: 810px;
+	background-color:aliceblue;
+}
+.hz3_3 ul li a{
+	float: left;
+	margin-top: 14px;
+	color: red;
+	border: 1px solid red;
+	font-size: 8px;
+}
+.hz3_3 ul li{
+	float:left;
+	width:145px;
+	height:240px;
+	background-color:aliceblue;
+	margin-left:45px;
+	margin-bottom: 5px;
+}
+.hz3_3 ul li img{
+	width: 145px;
+	height: 145px;
+	}
+.hz3_3 ul li:nth-child(4n){
+	margin-right: 0;
+}
+/*  4444444444444444444444444444444444444444444444444444*/
+.hz3_4{
+	float: left;
+	height: 300px;
+	width: 810px;
+	background-color: aliceblue;
+}
+.hz3_4s{
+	height: 42px;
+	width: 810px;
+	background-color: aliceblue;
+	border-bottom: 2px solid red;
+	margin-bottom: 8px;
+}
+.hz3_4s h1{
+	float: left;
+	color: black;
+	margin-left: 20px;
+	margin-top: auto;
+}
+.hz3_4s a{
+	float: right;
+	font-size: 18px;
+	margin-top: 10px;
+}
+.hz3_4x{
+	height: 210px;
+	width: 810px;
+	margin-top: 20px;
+	background-color: aliceblue;
+}
+.hz3_4x ul li{
+	float: left;
+	height: 170px;
+	width: 125px;
+	margin-top: 32px;
+	margin-left: 30px;
+}
+.hz3_4x ul li img{
+	width: 125px;
+	height: 110px;
+}
+.hz3_4x ul li p{
+	margin-top: 10px;
+	margin-left: 8px;
+}
+.hz3_4x ul li a{
+	margin-top: 10px;
+	margin-left: 20px;
+	color: black;
+}
+.hz3_4x ul li a:hover{
+	color: darkgray;
+}
+/* 					第444444444444444444444 */
+.hz4{
+	float: left;
+	width: 1090px;
+	height: 210px;
+	background-color: aliceblue;
+}
+.hz4 ul li{
+	float: left;
+	width: 105px;
+	height: 105px;
+	background-color: aliceblue;
+	margin-left: 28px;
+	margin-top: 33px;
+}
+.hz4 ul li img{
+	
+	width: 55px;
+	height: 55px;
+	margin-left: 25px;
+}
+.hz4 ul li p{
+	color: darkgray;
+	margin-top: 8px;
+}
+.WW{
+	position: fixed;
+	width: 1090px;
+	height: 60px;
+	background-color: rgb(46, 46, 46);
+	bottom: 0;
+	margin-left: 277px;
+}
+.w1{
+	float: left;
+	width: 100px;
+	height: 40px;
+	background-color: black;
+	margin-top: 10px;
+	margin-left: 30px;
+}
+.w1 img{
+	width: 100px;
+	height: 40px;
+}
+.w2{
+	float: left;
+	width: 700px;
+	height: 40px;
+	background-color: black;
+	margin-top: 10px;
+	margin-left: 20px;
+}
+.w2 img{
+	width: 700px;
+	height: 40px;
+}
+.w3{
+	float: right;
+	width: 200px;
+	height: 40px;
+	background-color: black;
+	margin-top: 10px;
+	margin-left: 20px;
+}
+.w3 img{
+	width: 200px;
+	height: 40px;
+}
+.p{
+	float: left;
+	width: 1090px;
+	height: 1450px;
+	background-color: black;
+	margin-left: 277px;
+}
